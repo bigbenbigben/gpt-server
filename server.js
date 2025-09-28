@@ -16,7 +16,7 @@ const setupArduinoHandler = require("./module/arduino/arduinoHandler");
 const setupMockInput = require("./module/mock/mockInput");
 
 // 共通イベントバス
-const procBus = require("./module/common/temp");
+const procBus = require("./module/common/eventBus");
 
 // Expressアプリケーションの設定
 const app = express();
