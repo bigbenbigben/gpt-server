@@ -1,6 +1,3 @@
-New RaspberryPi GPT server
+# About
 
-
-```
-node ./server.js
-```
+RaspberryPi ChatGPT server for "ChatGBT"
