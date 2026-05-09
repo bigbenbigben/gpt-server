@@ -1,5 +1,5 @@
 {
-  "name": "gpt-react2",
+  "name": "gpt-server",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
