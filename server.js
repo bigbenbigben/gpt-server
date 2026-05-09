@@ -25,11 +25,14 @@ const port = 3000;
 // Arduino接続
 const arduino = createArduino("/dev/serial0", 115200);
 
+// Mockモードの判定
+const isMock = process.argv.includes("--mock")
+
 // Arduino受信ハンドラ設定
 setupArduinoHandler(arduino, procBus);
 
 // モック時だけCLIからの入力を受け付ける
-if (process.env.MOCK === "1") {
+if (isMock) {
     setupMockInput(arduino, procBus);
 }
 
